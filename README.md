@@ -1,5 +1,7 @@
 # huashu-report
 
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/huashu-report/?utm_source=github&utm_medium=readme&utm_campaign=huashu-report) ｜ [English Guide →](https://www.huasheng.ai/en/skills/huashu-report/?utm_source=github&utm_medium=readme&utm_campaign=huashu-report)
+
 做机构级研究报告的 Agent Skill。规范不是想出来的，是从 2026 年顶级机构报告的实物里反向拆出来的（下载到 42 个 PDF，进量化统计的是 41 份；来源清单与解剖数据在 `corpus/`）。
 
 装上之后，你的 agent 做行业报告、白皮书、年度调研、数据洞察和 arXiv 论文时，会按研究员 / 编辑 / 信息设计师 / 数据可视化师四个角色依次工作，而不是把搜到的资料码成一个文档。
